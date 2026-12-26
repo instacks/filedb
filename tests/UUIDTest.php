@@ -1,7 +1,7 @@
 <?php
 
 use \PHPUnit\Framework\TestCase;
-use \VoltCMS\FileDB\UUID;
+use \InStacks\FileDB\UUID;
 
 class UUIDTest extends TestCase
 {

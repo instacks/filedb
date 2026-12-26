@@ -1,9 +1,13 @@
-# VoltCMS FileDB
+# inStacks FileDB
 
 Flat file DB based on JSON files: one directory per collection, one file per record. PHP 8.4 or later.
 
+```bash
+composer require instacks/filedb
+```
+
 ```php
-use VoltCMS\FileDB\FileDB;
+use InStacks\FileDB\FileDB;
 
 $db = new FileDB('/path/outside/of/the/web/root/users');
 
@@ -42,6 +46,8 @@ $db->deleteAll();
 
 Stored files stay as they are.
 
+- The package has moved: `voltcms/filedb` is now `instacks/filedb`, and the namespace `VoltCMS\FileDB` is `InStacks\FileDB`.
+  Remove the old package, require the new one and replace the namespace; the class and method names are the same.
 - PHP 8.4 or later is required.
 - `readAll()`, the search and `deleteAll()` no longer throw when a file is damaged; see above. `delete()` and `deleteAll()` remove
   damaged files.

@@ -1,6 +1,6 @@
 <?php
 
-namespace VoltCMS\FileDB;
+namespace InStacks\FileDB;
 
 /**
  * Flat file DB based on JSON files

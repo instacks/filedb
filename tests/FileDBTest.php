@@ -1,7 +1,7 @@
 <?php
 
 use \PHPUnit\Framework\TestCase;
-use \VoltCMS\FileDB\FileDB;
+use \InStacks\FileDB\FileDB;
 
 class FileDBTest extends TestCase
 {

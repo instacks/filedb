@@ -1,7 +1,7 @@
 <?php
 
 use PHPUnit\Framework\TestCase;
-use VoltCMS\FileDB\FileDB;
+use InStacks\FileDB\FileDB;
 
 /**
  * What happens on disk: complete files only, one writer at a time, and a file
@@ -47,7 +47,7 @@ class FileDBStorageTest extends TestCase
     /** Starts a second process that runs $code with a $db on the directory. */
     private static function start(string $code)
     {
-        $code = 'require "vendor/autoload.php"; $db = new VoltCMS\FileDB\FileDB(' . var_export(self::DB_DIRECTORY, true) . '); ' . $code;
+        $code = 'require "vendor/autoload.php"; $db = new InStacks\FileDB\FileDB(' . var_export(self::DB_DIRECTORY, true) . '); ' . $code;
         $process = proc_open([PHP_BINARY, '-r', $code], [1 => ['pipe', 'w']], $pipes);
         return [$process, $pipes[1]];
     }

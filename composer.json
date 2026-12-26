@@ -1,8 +1,8 @@
 {
-    "name": "voltcms/filedb",
+    "name": "instacks/filedb",
     "description": "Flat file DB based on JSON files",
     "type": "library",
-    "license": "ISC",
+    "license": "MIT",
     "authors": [
         {
             "name": "Jannis Rondorf",
@@ -17,7 +17,7 @@
     },
     "autoload": {
         "psr-4": {
-            "VoltCMS\\FileDB\\": "src/"
+            "InStacks\\FileDB\\": "src/"
         }
     },
     "scripts": {
